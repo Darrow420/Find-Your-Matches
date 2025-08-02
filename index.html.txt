@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Real Matches Near You</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fefefe;
+      color: #222;
+    }
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #e63946;
+      font-size: 28px;
+    }
+    .sub {
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .profiles {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 20px;
+    }
+    .profiles img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+    }
+    .questionnaire {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    select, input[type="radio"] {
+      margin-bottom: 10px;
+    }
+    .btn {
+      background: #e63946;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .trust {
+      font-size: 12px;
+      color: #777;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Real Women in <span id="city">Your City</span> Want to Chat 💬</h1>
+    <p class="sub">100% Privacy • Verified Profiles • No Credit Card Required</p>
+
+    <div class="profiles">
+      <div>
+        <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="Jessica">
+        <p>Jessica (28)</p>
+      </div>
+      <div>
+        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Monica">
+        <p>Monica (32)</p>
+      </div>
+      <div>
+        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Sophie">
+        <p>Sophie (25)</p>
+      </div>
+    </div>
+
+    <form class="questionnaire">
+      <label>Who are you looking for?</label>
+      <input type="radio" name="gender" value="women" checked> Women
+      <input type="radio" name="gender" value="men"> Men
+
+      <label>Your Age:</label>
+      <select>
+        <option>18–24</option>
+        <option>25–34</option>
+        <option>35–44</option>
+        <option>45+</option>
+      </select>
+
+      <label>What are you looking for?</label>
+      <input type="radio" name="intent" value="casual" checked> Casual Dating<br>
+      <input type="radio" name="intent" value="serious"> Serious Relationship<br>
+      <input type="radio" name="intent" value="chat"> Just Chatting
+    </form>
+
+    <a href="https://free.onlychat.space//tr?offer_id=63&aff_id=20&sub1=Rakib" class="btn">VIEW MATCHES ➜</a>
+
+    <p class="trust">We respect your privacy. All members are manually reviewed.</p>
+  </div>
+
+  <script>
+    // Optional: Auto-detect user's city using IP API (basic)
+    fetch('https://ipapi.co/json')
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById('city').innerText = data.city || 'Your City';
+      });
+  </script>
+</body>
+</html>
